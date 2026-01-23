@@ -67,7 +67,7 @@ function App() {
             <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="currentColor"/>
           </svg>
         </a>
-        <a href={`tel:${SHOP_DATA.phone}`} className="cta-button">Call Now</a>
+        <a href={`tel:${SHOP_DATA.phone1}`} className="cta-button">Call Now</a>
         <div className={`hamburger ${isMenuOpen ? 'open' : ''}`} onClick={() => setIsMenuOpen(!isMenuOpen)}>
           <span></span>
           <span></span>
@@ -94,13 +94,16 @@ function App() {
           </div>
           <div className="footer-section">
             <h3>Contact Details</h3>
-            <p>Phone: +91 9373112120,<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; +91 7030508090,<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; +91 7796565090</p>
-            <p>WhatsApp: +91 9373112120</p>
-            <p>Email: info@tulsimobile.com</p>
+            <p><strong>Phone:</strong></p>
+            <p>+91 9373112120</p>
+            <p>+91 7030508090</p>
+            <p>+91 7796565090</p>
+            <p><strong>WhatsApp:</strong> +91 9373112120</p>
+            <p><strong>Email:</strong> info@tulsimobile.com</p>
           </div>
         </div>
         <div className="footer-bottom">
-          <p>&copy; 2024 Tulsi Mobile. All rights reserved.</p>
+          <p>&copy; 2026 Tulsi Mobile. All rights reserved.</p>
         </div>
       </div>
     </footer>
@@ -157,7 +160,7 @@ function App() {
             <div className="feature">
               <div className="icon">🛠️</div>
               <h3>Expert Experience</h3>
-              <p>Over 10 years of experience in mobile technology and customer service.</p>
+              <p>Over 15 years of experience in mobile technology and customer service.</p>
             </div>
             <div className="feature">
               <div className="icon">✅</div>
@@ -183,7 +186,7 @@ function App() {
         <div className="container">
           <div className="stats-grid">
             <div className="stat-card">
-              <h3>10+</h3>
+              <h3>15+</h3>
               <p>Years of Experience</p>
             </div>
             <div className="stat-card">
@@ -209,7 +212,7 @@ function App() {
           <p>Contact Tulsi Mobile today for expert advice, unbeatable prices, and exceptional service. Your satisfaction is our priority!</p>
           <div className="cta-buttons">
             <a href={`https://wa.me/${SHOP_DATA.whatsapp}?text=Hello,%20I%20need%20help%20with%20mobile%20services`} target="_blank" rel="noopener noreferrer" className="whatsapp-btn">WhatsApp Us</a>
-            <a href={`tel:${SHOP_DATA.phone}`} className="call-btn">Call Now</a>
+            <a href={`tel:${SHOP_DATA.phone1}`} className="call-btn">Call Now</a>
           </div>
         </div>
       </section>
@@ -234,10 +237,11 @@ function App() {
               <div className="product-image">
                 <img src={product.logo} alt={product.name} />
               </div>
-              <h3>{product.name}</h3>
-              <p>Price Starts At </p>
-              <p className="price">{product.price}</p>
-              <a href={`https://wa.me/${SHOP_DATA.whatsapp}?text=Interested%20in%20${product.name}`} className="buy-btn">Buy Now</a>
+              <div className="product-details">
+                <div className="product-name">{product.name}</div>
+                <div className="product-price">{product.price}</div>
+                <a href={`https://wa.me/${SHOP_DATA.whatsapp}?text=Interested%20in%20${product.name}`} className="buy-btn">Buy Now</a>
+              </div>
             </div>
           ))}
         </div>
@@ -288,7 +292,7 @@ function App() {
             </div>
             <div className="cta-buttons">
               <a href={`https://wa.me/${SHOP_DATA.whatsapp}?text=Hello,%20I%20need%20help%20with%20mobile%20services`} target="_blank" rel="noopener noreferrer" className="whatsapp-btn">WhatsApp Us</a>
-              <a href={`tel:${SHOP_DATA.phone}`} className="call-btn">Call Now</a>
+              <a href={`tel:${SHOP_DATA.phone1}`} className="call-btn">Call Now</a>
               <a href={SHOP_DATA.directionsUrl} target="_blank" rel="noopener noreferrer" className="directions-btn">Get Directions</a>
             </div>
           </div>
