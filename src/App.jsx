@@ -315,7 +315,7 @@ function App() {
               </div>
               <div className="info-item">
                 <h3>🕒 Business Hours</h3>
-                <p>Monday - Sunday <br /> 10:00 AM - 8:00 PM</p>
+                <p>Monday - Sunday <br /> 10:00 AM - 9:00 PM</p>
               </div>
             </div>
             <div className="social-media">
